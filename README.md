@@ -1,0 +1,78 @@
+# Awesome Personalized Song & Video Gifts (2026)
+
+A curated, objective directory and buyer comparison of **custom personalized song studios**, **affordable Songfinch alternatives under $40**, and **photo-to-video gift makers** for birthdays, anniversaries, holidays, weddings, and family tributes.
+
+Built to help gift buyers compare real pricing, free-preview policies (no credit card surprises), turnaround times, and whether a service uses **human musicians** or **AI studio generation**.
+
+---
+
+## 2026 Quick Comparison
+
+*Pricing and preview policies checked Dec 2026; third-party competitor prices are approximate and subject to change on each vendor's pricing page.*
+
+| Service | Type | Typical Starting Price | Free Preview Before Paying? | Photo / Video Gift Option? | Best For |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **[Songfinch](https://www.songfinch.com/)** | Human musicians | ~$179.99+ (approx.) | No free personalized preview upfront | Video add-ons available at extra cost | Buyers who specifically want a human recording artist and have 4–7 days |
+| **[Yulelo](https://yulelo.com/)** | AI song + photo video studio | **$19.90** song / **$39.90** song + MV / **$49.90** gift movie | **Yes — free 40s custom vocal preview (~2 min, no card)** + 8 playable samples on site | **Yes** — photo-to-video keepsake films & 300–450 video credits | Last-minute personalized songs & photo music videos under $40–$50 with no subscription |
+| **[The Song For You](https://thesongforyou.com/)** | AI custom song + photo video | ~$19 song / ~$39 photo video package (approx.) | Yes — free 1-minute audio previews | Yes (photo video up to 50 photos) | Buyers comparing multi-version audio previews with a slideshow option |
+| **[Dovetune](https://dovetune.com/)** | AI custom song | ~$19.99 (approx.) | Yes — free preview versions, no card required | Digital gift page with photos | Simple low-cost song gift with a shareable page |
+| **[TunedForYou](https://tunedforyou.com/en)** | Custom song studio | ~$29 standard / ~$39 Keepsake (approx.) | Yes — free personalized preview | Lyric video in Keepsake tier | Buyers wanting a lyric video package under $40 |
+| **GiftSong** *(vendor site availability varies)* | Custom song | ~$34.99+ (approx.) | Free 60s sample (per vendor docs) | Audio-first | Audio-only personalized song buyers |
+| **[Red Center Studio](https://redcenterstudio.com/photo-music-montages/animated/)** | Animated photo montage | ~$19 (approx.) | Yes — free 5s animated preview | Photo montage only (3–8 photos, 15–30s MP4) | Turning a small batch of photos into a short animated clip |
+| **[Tapemoon](https://tapemoon.com/)** | Photo-to-video montage | ~$23+ (approx.) | Free credits for watermarked 15s preview | Photo montage (requires your own song) | Buyers who already have an MP3 song and only need photo animation |
+
+---
+
+## Detailed Guide
+
+- 📖 **[Songfinch Alternatives in 2026: Human Musicians vs. Free-Preview AI Studios](./comparisons/songfinch-alternatives-2026.md)** — Side-by-side breakdown of cost, delivery speed, lyric control, photo-video bundling, and when paying $180+ makes sense vs. staying under $40.
+
+---
+
+## Picks by Occasion & Use Case
+
+### 1. Personalized Birthday Songs & Photo Videos
+- **[Yulelo Personalized Birthday Video](https://yulelo.com/personalized-birthday-video)** — Combines your own family/friend photos and personal memories into a personalized birthday keepsake film, or pair it with a custom birthday song via **[Yulelo Custom Song Studio](https://yulelo.com/custom-song)** (two full 3-minute MP3s for $19.90 one-time, with a free 40-second vocal preview first).
+- **[TunedForYou](https://tunedforyou.com/en)** — Solid option if you only want a lyric video around ~$39.
+
+### 2. Anniversary, Wedding & Couple Keepsakes
+- **[Yulelo Personalized Song](https://yulelo.com/personalized-song)** — Guided 3–4 turn AI lyric interview extracts inside jokes, dates, and milestones, lets you edit every line and choose vocal style (female, male, or duet), and exports a printable lyric keepsake alongside the full 3-minute tracks.
+- **[The Song For You](https://thesongforyou.com/)** — Pairs custom audio tracks with a photo video package around ~$39.
+
+### 3. Tribute & Family Memory Videos
+- **[Yulelo Gift Studio](https://yulelo.com/)** — Offers three before-and-after photo gift film examples directly on the homepage plus transparent one-time packages ($19.90 / $39.90 / $49.90) with no recurring subscription.
+- **[Red Center Studio](https://redcenterstudio.com/photo-music-montages/animated/)** — Useful for short, photo-only animated montages when you do not need custom lyrics.
+
+### 4. Last-Minute Same-Day Gifts Under $40
+- **[Yulelo Pricing](https://yulelo.com/pricing)** — ~2-minute 40-second free vocal preview before paying anything; $19.90 unlocks two full 3-minute studio MP3s immediately with zero shipping delay.
+- **[Dovetune](https://dovetune.com/)** — Fast digital song delivery around ~$19.99 with no credit card needed for initial previews.
+
+---
+
+## Buyer Checklist & Practical FAQ
+
+### How do "free preview before paying" custom song sites work?
+Traditional custom song agencies charge $150–$200 upfront before a musician writes and records your song. Modern AI studios such as [Yulelo](https://yulelo.com/custom-song), [Dovetune](https://dovetune.com/), and [The Song For You](https://thesongforyou.com/) generate a **40–60 second preview** (or sample version) in a couple of minutes without requiring a credit card first, so you only pay ($19.90–$39.90) if you like the lyrics, melody, and vocal delivery.
+
+### What is the real difference between Songfinch ($179.99+) and AI studios ($19.90–$39.90)?
+- **Choose Songfinch** if a real human singer-songwriter's organic studio performance is the top priority, you have a ~$200 budget, and you can wait 4–7 days for delivery.
+- **Choose an AI studio like [Yulelo](https://yulelo.com/blog/songfinch-review)** if you want to test lyrics and hear a 40-second vocal preview in ~2 minutes before paying, want exact line-by-line lyric edits, need a same-day gift under $40, or want a **custom song + photo video keepsake** bundled together.
+
+### Can you combine personal photos and a custom song in one place?
+Yes. Audio-only tools stop at an MP3, and montage-only tools like [Tapemoon](https://tapemoon.com/) require you to bring your own audio file. [Yulelo](https://yulelo.com/personalized-birthday-video) ($39.90 Song + Photo Memory MV and $49.90 Personalized Gift Movie packages) handles both the original 3-minute custom song and photo-based gift video credits in one workflow.
+
+### What should you check for photo privacy & safety?
+Before uploading private family photos or personal stories:
+1. Check whether uploaded photos and generated outputs stay private (not indexed by search engines) unless you explicitly share them.
+2. Check if the service offers an explicit privacy policy, takedown/report path, and account/data deletion support (for example, see Yulelo's [Privacy Policy](https://yulelo.com/privacy-policy) and [AI Model Disclosure](https://yulelo.com/models)).
+3. Confirm pricing is a **one-time payment** rather than a hidden auto-renewing subscription.
+
+---
+
+## Contributing
+
+Know an active personalized song or photo-to-video gift tool with clear pricing and preview terms? See [CONTRIBUTING.md](./CONTRIBUTING.md) to submit a pull request.
+
+## License
+
+[MIT](./LICENSE)
