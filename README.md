@@ -32,19 +32,22 @@ Built to help gift buyers compare real pricing, free-preview policies (no credit
 ## Picks by Occasion & Use Case
 
 ### 1. Personalized Birthday Songs & Photo Videos
-- **[Yulelo Personalized Birthday Video](https://yulelo.com/personalized-birthday-video)** — Combines your own family/friend photos and personal memories into a personalized birthday keepsake film, or pair it with a custom birthday song via **[Yulelo Custom Song Studio](https://yulelo.com/custom-song)** (two full 3-minute MP3s for $19.90 one-time, with a free 40-second vocal preview first).
+- **[Yulelo Custom Birthday Song](https://yulelo.com/custom-birthday-song)** — Milestone 21st, 30th, 40th, and 50th+ birthday songs or lighthearted friend roasts with their name in the lyrics (two full 3-minute MP3s for $19.90 one-time after a free 40-second vocal preview).
+- **[Yulelo Personalized Birthday Video](https://yulelo.com/personalized-birthday-video)** — Combines your own family/friend photos and personal memories into a personalized birthday keepsake film ($39.90 bundle with 300 video credits).
 - **[TunedForYou](https://tunedforyou.com/en)** — Solid option if you only want a lyric video around ~$39.
 
-### 2. Anniversary, Wedding & Couple Keepsakes
-- **[Yulelo Personalized Song](https://yulelo.com/personalized-song)** — Guided 3–4 turn AI lyric interview extracts inside jokes, dates, and milestones, lets you edit every line and choose vocal style (female, male, or duet), and exports a printable lyric keepsake alongside the full 3-minute tracks.
+### 2. Anniversary, Wedding & Wife/Partner Keepsakes
+- **[Yulelo Custom Song for Wife](https://yulelo.com/custom-song-for-wife)** — Turns first-apartment stories, morning coffee habits, and wedding vows into a warm acoustic ballad, piano ballad, or romantic duet.
+- **[Yulelo Custom Anniversary Song](https://yulelo.com/custom-anniversary-song)** — Built for 1st paper, 5th, 10th, and 25th milestones with a printable lyric sheet and optional couple photo movie ($39.90).
 - **[The Song For You](https://thesongforyou.com/)** — Pairs custom audio tracks with a photo video package around ~$39.
 
 ### 3. Tribute & Family Memory Videos
 - **[Yulelo Gift Studio](https://yulelo.com/)** — Offers three before-and-after photo gift film examples directly on the homepage plus transparent one-time packages ($19.90 / $39.90 / $49.90) with no recurring subscription.
 - **[Red Center Studio](https://redcenterstudio.com/photo-music-montages/animated/)** — Useful for short, photo-only animated montages when you do not need custom lyrics.
 
-### 4. Last-Minute Same-Day Gifts Under $40
-- **[Yulelo Pricing](https://yulelo.com/pricing)** — ~2-minute 40-second free vocal preview before paying anything; $19.90 unlocks two full 3-minute studio MP3s immediately with zero shipping delay.
+### 4. Last-Minute Same-Day Gifts & Cheapest Custom Songs Under $20
+- **[Yulelo Cheapest Custom Song Comparison](https://yulelo.com/cheapest-custom-song)** — Side-by-side 2026 cost and hidden-fee breakdown ($19.90 flat with two 3-minute MP3s, zero download surcharges, and a ~2-minute free 40s preview before paying).
+- **[Yulelo Pricing](https://yulelo.com/pricing)** — Transparent one-time tiers ($19.90 / $39.90 / $49.90) with zero subscription.
 - **[Dovetune](https://dovetune.com/)** — Fast digital song delivery around ~$19.99 with no credit card needed for initial previews.
 
 ---

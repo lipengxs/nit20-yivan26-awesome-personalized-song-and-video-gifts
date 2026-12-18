@@ -42,7 +42,11 @@ Choosing a personalized song or photo video gift comes down to three practical t
 ## Related Yulelo Resources
 
 - Homepage & Real Samples: https://yulelo.com/
+- Cheapest Custom Song ($19.90 Flat, No Hidden Fees): https://yulelo.com/cheapest-custom-song
 - Custom Song Studio ($19.90, free 40s preview): https://yulelo.com/custom-song
+- Custom Birthday Song: https://yulelo.com/custom-birthday-song
+- Custom Song for Wife: https://yulelo.com/custom-song-for-wife
+- Custom Anniversary Song: https://yulelo.com/custom-anniversary-song
 - Personalized Song Gifts: https://yulelo.com/personalized-song
 - Personalized Birthday Video: https://yulelo.com/personalized-birthday-video
 - Transparent One-Time Pricing: https://yulelo.com/pricing
