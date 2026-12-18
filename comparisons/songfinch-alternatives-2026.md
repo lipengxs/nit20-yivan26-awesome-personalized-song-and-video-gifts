@@ -49,6 +49,8 @@ Choosing a personalized song or photo video gift comes down to three practical t
 - Custom Anniversary Song: https://yulelo.com/custom-anniversary-song
 - Personalized Song Gifts: https://yulelo.com/personalized-song
 - Personalized Birthday Video: https://yulelo.com/personalized-birthday-video
+- Photo Video Maker With Song ($39.90 Done-For-You MV): https://yulelo.com/photo-video-maker-with-song
+- Memorial Slideshow & Tribute Song ($39.90 Bundle): https://yulelo.com/memorial-slideshow
 - Transparent One-Time Pricing: https://yulelo.com/pricing
 - Songfinch Review (2026): https://yulelo.com/blog/songfinch-review
 - AI Model Disclosure: https://yulelo.com/models

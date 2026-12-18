@@ -41,7 +41,9 @@ Built to help gift buyers compare real pricing, free-preview policies (no credit
 - **[Yulelo Custom Anniversary Song](https://yulelo.com/custom-anniversary-song)** — Built for 1st paper, 5th, 10th, and 25th milestones with a printable lyric sheet and optional couple photo movie ($39.90).
 - **[The Song For You](https://thesongforyou.com/)** — Pairs custom audio tracks with a photo video package around ~$39.
 
-### 3. Tribute & Family Memory Videos
+### 3. Tribute, Memorial & Family Memory Videos
+- **[Yulelo Memorial Slideshow Maker](https://yulelo.com/memorial-slideshow)** — Dignified family tribute videos and memorial slideshows paired with an original 3-minute tribute song ($39.90 Song + Photo MV bundle or $49.90 Gift Movie, zero timeline editing).
+- **[Yulelo Photo Video Maker With Song](https://yulelo.com/photo-video-maker-with-song)** — Done-for-you alternative to DIY slideshow editors: Yulelo composes the original song first (free 40s preview) and pairs it with 300 photo-video credits ($39.90 one-time).
 - **[Yulelo Gift Studio](https://yulelo.com/)** — Offers three before-and-after photo gift film examples directly on the homepage plus transparent one-time packages ($19.90 / $39.90 / $49.90) with no recurring subscription.
 - **[Red Center Studio](https://redcenterstudio.com/photo-music-montages/animated/)** — Useful for short, photo-only animated montages when you do not need custom lyrics.
 
